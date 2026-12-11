@@ -2,7 +2,7 @@
 
 # 👋 Hey! I'm Rajshree
 
-### 2nd Year CSE Student | Full-Stack Developer | Building Scalable Web Applications
+### 3rd Year CSE Student | Full-Stack Developer | Building Scalable Web Applications
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=rajshrees093-ai&style=flat-square&color=blueviolet" alt="Profile Views"/>
